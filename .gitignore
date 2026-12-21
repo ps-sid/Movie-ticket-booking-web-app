@@ -1,0 +1,4 @@
+bookings.json
+bookings.csv
+.venv/
+__pycache__/
